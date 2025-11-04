@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificates - Gesang</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1></h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="certificates.html" class="active">Certificates</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+<section id="certificates" class="certificates-section">
+  <h2>Certificates</h2>
+
+  <div class="certificate-pair">
+    <div class="certificate-item">
+      <img src="images/cisco 1.jpeg" alt="Certificate 1" class="zoomable">
+      <img src="images/cisco 2.jpeg" alt="Certificate 2" class="zoomable">
+      <p>🌟Cisco - Cisco Networking Academy</p>
+    </div>
+    <div class="certificate-item">
+      <img src="images/aguna 1.jpeg" alt="Certificate 1" class="zoomable">
+      <img src="images/aguna 5.jpeg" alt="Certificate 2" class="zoomable">
+      <p>🌟Aguna Course</p>
+    </div>
+  </div>
+
+  <div class="certificate-pair">
+    <div class="certificate-item">
+      <img src="images/fortinet 1.jpeg" alt="Certificate 3" class="zoomable">
+      <p>🌟Cyber Security Fundamentals - Fortinet Training Institute</p>
+    </div>
+    <div class="certificate-item">
+      <img src="images/idn 1.jpeg" alt="Certificate 4" class="zoomable">
+      <p>🌟ID-Networkers</p>
+    </div>
+  </div>
+
+  <div class="certificate-pair">
+    <div class="certificate-item">
+      <img src="images/linkedin 1.webp" alt="Certificate 5" class="zoomable">
+      <p>🌟LinkedIn</p>
+    </div>
+    <div class="certificate-item">
+      <img src="images/redhat 1.jpeg" alt="Certificate 6" class="zoomable">
+      <p>🌟RedHat - RedHat Academy</p>
+    </div>
+  </div>
+
+  <!-- Popup buat zoom -->
+  <div id="imagePopup" class="popup">
+    <img id="popupImage" src="" alt="Zoomed Certificate">
+  </div>
+</section>
+
+<!-- ✨ Modal popup untuk tampilan sertifikat penuh -->
+<div id="imageModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modalImage" />
+</div>
+
+  <footer>
+    <p>Designed and developed by Gesang | © 2025</p>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>
